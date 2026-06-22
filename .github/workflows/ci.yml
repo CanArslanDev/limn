@@ -24,7 +24,7 @@ jobs:
       # Node 20 actions runtime. checkout/setup-node moved to v6; pnpm/action-setup
       # moved to v5. Workflow Node matrix below is independent of the runner Node.
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Set up pnpm
         uses: pnpm/action-setup@v5
