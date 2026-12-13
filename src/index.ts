@@ -11,45 +11,40 @@
  * tree-shaking but are not required.
  */
 
-export { ai } from "./client/ai.js";
+export type { RegisteredTool, ToolDefinition } from "./agent/tool.js";
 export { tool } from "./agent/tool.js";
-export { defineConfig } from "./config/define_config.js";
+export { ai } from "./client/ai.js";
 
 export type {
   AskOptions,
   Attachment,
-  ChatOptions,
   ChatMessage,
+  ChatOptions,
   ExtractOptions,
   ImageAttachment,
   ImageSource,
   StreamOptions,
   SupportedImageMimeType,
 } from "./client/options.js";
-
+export type { TraceworksUserConfig } from "./config/define_config.js";
+export { defineConfig } from "./config/define_config.js";
 export type { TraceworksConfig } from "./config/traceworks_config.js";
-export type { ModelName } from "./providers/model_name.js";
-export type { RegisteredTool, ToolDefinition } from "./agent/tool.js";
-
-export {
-  AnthropicProvider,
-  type AnthropicProviderOptions,
-} from "./providers/anthropic/anthropic_provider.js";
-
-export {
-  OpenAIProvider,
-  type OpenAIProviderOptions,
-} from "./providers/openai/openai_provider.js";
-
 export {
   AuthError,
   ConfigLoadError,
-  TraceworksError,
   ModelTimeoutError,
   ProviderError,
   RateLimitError,
   SchemaValidationError,
   ToolExecutionError,
+  TraceworksError,
 } from "./errors/index.js";
-
-export type { TraceworksUserConfig } from "./config/define_config.js";
+export {
+  AnthropicProvider,
+  type AnthropicProviderOptions,
+} from "./providers/anthropic/anthropic_provider.js";
+export type { ModelName } from "./providers/model_name.js";
+export {
+  OpenAIProvider,
+  type OpenAIProviderOptions,
+} from "./providers/openai/openai_provider.js";

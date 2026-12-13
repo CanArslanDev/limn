@@ -9,6 +9,8 @@ import { newTraceId, newUlid } from "../../src/trace/trace_id.js";
 
 const CROCKFORD_ALPHABET = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
 
+// Only `Date` is faked: `newUlid` reads `Date.now()`, and faking the timers
+// too made Vitest 4's afterEach hook time out on Node 20.10.
 afterEach(() => {
   vi.useRealTimers();
 });
@@ -50,7 +52,7 @@ describe("newUlid", () => {
     // prefix decodes back to it. Decoding is the inverse of encodeTime in
     // the production module: reduce 5-bit chunks back into a 48-bit number.
     const fixed = 1_730_000_000_000;
-    vi.useFakeTimers();
+    vi.useFakeTimers({ toFake: ["Date"] });
     vi.setSystemTime(fixed);
 
     const ulid = newUlid();
@@ -67,7 +69,7 @@ describe("newUlid", () => {
   });
 
   it("is lexicographically sortable by creation time", () => {
-    vi.useFakeTimers();
+    vi.useFakeTimers({ toFake: ["Date"] });
     vi.setSystemTime(1_700_000_000_000);
     const earlier = newUlid();
     vi.setSystemTime(1_700_000_001_000);

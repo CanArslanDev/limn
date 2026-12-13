@@ -11,8 +11,8 @@ import { ANTHROPIC_MODELS, OPENAI_MODELS } from "../../src/providers/model_name.
 import { OpenAIProvider } from "../../src/providers/openai/openai_provider.js";
 import type { Provider } from "../../src/providers/provider.js";
 import {
-  type ProviderName,
   getProvider,
+  type ProviderName,
   providerFor,
   registerProvider,
   resolveProvider,

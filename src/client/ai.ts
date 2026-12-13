@@ -23,7 +23,7 @@ import type { ModelName } from "../providers/model_name.js";
 import type { ProviderRequest } from "../providers/provider.js";
 import { type ProviderName, providerFor, resolveProvider } from "../providers/registry.js";
 import { FileSystemTraceSink } from "../trace/file_sink.js";
-import { type TraceRecord, type TraceSink, noopSink } from "../trace/trace.js";
+import { noopSink, type TraceRecord, type TraceSink } from "../trace/trace.js";
 import type {
   AskOptions,
   ChatMessage,

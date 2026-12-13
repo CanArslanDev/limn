@@ -19,10 +19,8 @@ jobs:
       matrix:
         node: ["20.10.0", "22.x"]
     steps:
-      # Action major versions bumped to ones whose runners support Node 24
-      # natively, ahead of the 2026-06-02 default flip that retires the
-      # Node 20 actions runtime. checkout/setup-node moved to v6; pnpm/action-setup
-      # moved to v5. Workflow Node matrix below is independent of the runner Node.
+      # Action majors run on the Node 24 actions runtime. The Node matrix
+      # below is the Node the library is tested on, independent of the runner.
       - name: Checkout
         uses: actions/checkout@v7
 
