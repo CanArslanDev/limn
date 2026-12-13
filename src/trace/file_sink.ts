@@ -23,7 +23,7 @@
  * bad file.
  */
 
-import { mkdir, readFile, readdir, rename, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, rename, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import type { TraceRecord, TraceSink } from "./trace.js";
 import { newUlid } from "./trace_id.js";

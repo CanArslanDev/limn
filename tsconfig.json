@@ -32,7 +32,6 @@
     "outDir": "./dist",
     "rootDir": "./src",
 
-    "baseUrl": ".",
     "paths": {
       "traceworks": ["./src/index.ts"],
       "traceworks/*": ["./src/*"]
