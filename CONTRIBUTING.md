@@ -9,7 +9,7 @@ Traceworks is a TypeScript-first library that wraps Anthropic and OpenAI behind 
 ## Getting started
 
 - Clone: `git clone https://github.com/CanArslanDev/traceworks.git`
-- Install: `pnpm install` (the repo pins pnpm 9.x via `packageManager`; Node 20.10+ via `.nvmrc`)
+- Install: `pnpm install` (the repo pins pnpm 9.x via `packageManager`; Node 22.18+ via `.nvmrc`)
 - Build: `pnpm run build`
 - Test: `pnpm run test`
 - Typecheck: `pnpm run typecheck`

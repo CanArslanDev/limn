@@ -3,7 +3,7 @@
 > Trace your AI calls. Locally. A TypeScript-first library for building, debugging, and operating LLM applications.
 
 [![npm](https://img.shields.io/npm/v/traceworks?label=npm)](https://www.npmjs.com/package/traceworks)
-[![Node](https://img.shields.io/badge/node-%E2%89%A5%2020.10-green)](https://nodejs.org)
+[![Node](https://img.shields.io/badge/node-%E2%89%A5%2022.18-green)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/typescript-%E2%89%A5%205.6-blue)](https://www.typescriptlang.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
