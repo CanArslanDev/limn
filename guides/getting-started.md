@@ -4,7 +4,7 @@ This guide walks you from `npm install traceworks` to your first working LLM cal
 
 ## Install
 
-Traceworks requires Node.js 20.10 or newer.
+Traceworks requires Node.js 22.18 or newer.
 
 ```bash
 pnpm add traceworks

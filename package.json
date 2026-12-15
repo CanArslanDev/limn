@@ -60,7 +60,7 @@
     "LICENSE"
   ],
   "engines": {
-    "node": ">=20.10.0"
+    "node": ">=22.18.0"
   },
   "packageManager": "pnpm@9.12.0",
   "scripts": {
@@ -97,11 +97,11 @@
     "@anthropic-ai/sdk": "^0.30.1",
     "@biomejs/biome": "^2.6.11",
     "@types/node": "^26.6.12",
-    "@vitest/coverage-v8": "^4.1.12",
+    "@vitest/coverage-v8": "^5.1.2",
     "openai": "^4.67.3",
-    "tsup": "^8.3.0",
+    "tsup": "^9.0.0",
     "typescript": "^6.0.3",
-    "vite": "^6.4.6",
-    "vitest": "^4.1.12"
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   }
 }

@@ -10,6 +10,10 @@ All notable changes to this project are documented here. Format follows
 
 ### Changed
 
+- Node.js 22.18 or newer is now required (was 20.10). Node 20 reached end of
+  life in April 2026, and the build and test tooling (tsup 9, Vite 8, Vitest 5)
+  no longer installs on it.
+
 ### Fixed
 
 ## [0.1.0] - 2026-04-29 - layer 1 + anthropic + openai + minimal trace

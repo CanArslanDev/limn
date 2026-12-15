@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node: ["20.10.0", "22.x"]
+        node: ["22.18.0", "24.x"]
     steps:
       # Action majors run on the Node 24 actions runtime. The Node matrix
       # below is the Node the library is tested on, independent of the runner.
@@ -49,7 +49,7 @@ jobs:
         run: pnpm run test:coverage
 
       - name: Upload coverage to Codecov
-        if: matrix.node == '20.10.0'
+        if: matrix.node == '22.18.0'
         uses: codecov/codecov-action@v7
         with:
           files: coverage/lcov.info
