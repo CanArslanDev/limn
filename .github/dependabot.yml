@@ -34,6 +34,13 @@ updates:
       # shape that lacks `.object` under vitest. Bump deliberately after
       # confirming the pinned vitest can import the new Zod.
       - dependency-name: zod
+      # TypeScript 7 ships no compiler API: the `typescript` package only
+      # exports its version. tsup 9.0.0 reads that API for the declaration
+      # build, also with `@typescript/typescript6` installed, so
+      # `pnpm run build` fails. Remove this once a tsup release builds
+      # declarations with TypeScript 7.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
     groups:
       build-tooling:
         patterns:
